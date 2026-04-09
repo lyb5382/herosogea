@@ -1,0 +1,44 @@
+/* src/pages/CharacterList.css */
+.roster-wrapper {
+    padding: 60px 20px;
+    min-height: 100vh;
+}
+
+.roster-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.roster-title {
+    color: var(--accent-gold);
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.roster-sub {
+    color: #888;
+    font-size: 1.1rem;
+}
+
+.card-grid {
+    display: grid;
+    /* 핵심: 화면 크기에 맞춰서 카드 개수 자동 조절 */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* 모바일 화면 (미디어 쿼리) */
+@media (max-width: 768px) {
+    .roster-title {
+        font-size: 2rem;
+    }
+
+    .card-grid {
+        gap: 30px;
+        padding: 10px;
+    }
+}
