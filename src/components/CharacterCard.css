@@ -200,3 +200,12 @@
         opacity: 0.3;
     }
 }
+
+.char-mbti {
+    color: var(--accent-danger);
+    font-size: 0.85rem;
+    margin-top: 8px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    opacity: 0.9;
+}

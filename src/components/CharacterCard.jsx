@@ -19,6 +19,7 @@ const CharacterCard = ({ character }) => {
                     <div className="card-header">
                         <h2 className="char-name">{character.name}</h2>
                         <span className="char-class">{character.class}</span>
+                        <div className="char-mbti">{character.mbti} • {character.enneagram}</div>
                     </div>
 
                     <div className="char-image-container">
